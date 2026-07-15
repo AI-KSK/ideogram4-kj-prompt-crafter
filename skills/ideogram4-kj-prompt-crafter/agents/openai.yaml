@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ideogram 4 KJ Prompt Crafter"
+  short_description: "把任意输入转换为源码兼容的超详细 Ideogram 4 JSON 提示词"
+  default_prompt: "Use $ideogram4-kj-prompt-crafter to convert my idea into a detailed KJ-compatible Ideogram 4 JSON prompt."
